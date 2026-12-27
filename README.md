@@ -1,5 +1,7 @@
 # Backend Node.js — Data e Hora
 
+**Português** · [English](README.en.md)
+
 Backend simples desenvolvido com Node.js e Express.
 
 ## Endpoints
