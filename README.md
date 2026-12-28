@@ -47,6 +47,8 @@ npm start
 
 O servidor ficará disponível em `http://localhost:3000`.
 
+Para usar outra porta, defina `PORT` entre 1 e 65535. Exemplo no Bash: `PORT=3100 npm start`. Se a porta estiver ocupada ou for inválida, o servidor informa o erro e encerra.
+
 ### Executar testes
 ```bash
 npm test

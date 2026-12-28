@@ -46,6 +46,8 @@ npm start
 
 Open `http://localhost:3000`.
 
+To change the port, set `PORT` to a number from 1 to 65535. Example in Bash: `PORT=3100 npm start`. If the port is invalid or already in use, the server reports the error and exits.
+
 ### Tests
 
 ```bash
